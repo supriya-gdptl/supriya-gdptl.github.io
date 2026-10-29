@@ -35,6 +35,7 @@ Please find my [resume here](https://drive.google.com/file/d/1j4rtCEZBmFccMyfyj1
 
 
 ### Updates:
+* \[*Oct 2026*\] Completed setting up local coding agent with Codex CLI and Gemma4-12B LLM
 * \[*Oct 2026*\] Created a website to list top AI tutorials: [AI Tutorial List](https://supriya-gdptl.github.io/ai-tutorial-list/)
 * \[*May 2026*\] ✅ Completed project: [AI-Powered Document Content Matcher](https://github.com/supriya-gdptl/upload_validator)
   * 📊 **AI-Powered Content Validation:** Automatically verifies that user-uploaded files (images, PDFs, videos) match their text descriptions.
