@@ -4,32 +4,37 @@ permalink: /education/
 author_profile: true
 ---
 
-##  *Education*
+<div class="education-timeline">
+  <article class="education-entry">
+    <div class="education-entry__logo"><img src="https://www.sfu.ca/content/sfu/communicators-toolkit/brand/guidelines/logos/logo-types/_jcr_content/main_content/image_1142589382.img.original.low.png/1729103700135.png" alt="Simon Fraser University logo"></div>
+    <div>
+      <span class="portfolio-kicker">September 2019 – June 2023 · Vancouver, Canada</span>
+      <h2>Simon Fraser University</h2>
+      <p><strong>M.Sc. in Computing Science (Thesis)</strong></p>
+      <p>Research focus: Computer Vision and Computer Graphics. Advisor: <a href="https://msavva.github.io/">Prof. Manolis Savva</a>.</p>
+      <p><a href="https://summit.sfu.ca/item/36104">Master’s thesis ↗</a></p>
+    </div>
+  </article>
 
-* **MS-Thesis in Computer Vision and Graphics** (Sept, 2019 - June, 2023)
-  * Institute: **Simon Fraser University, Vancouver, Canada**
-  * Advisor: [Manolis Savva](http://msavva.github.io/)
-      
+  <article class="education-entry">
+    <div class="education-entry__logo"><img src="https://www.iith.ac.in/assets/images/news/Logo_SanskritMotto_Horizontal.png" alt="Indian Institute of Technology Hyderabad logo"></div>
+    <div>
+      <span class="portfolio-kicker">August 2015 – July 2018 · Hyderabad, India</span>
+      <h2>Indian Institute of Technology Hyderabad</h2>
+      <p><strong>M.Tech. in Computer Science</strong> · GPA: 9.50 / 10.0</p>
+      <p>Research in machine learning and social graph analysis. Advisor: <a href="https://www.iith.ac.in/~vineethnb/">Prof. Vineeth N. Balasubramanian</a>.</p>
+      <p>Research work includes <a href="https://arxiv.org/pdf/1711.04150.pdf">STWalk</a> and <a href="https://arxiv.org/pdf/1612.09435.pdf">HCODA</a>.</p>
+    </div>
+  </article>
 
-* **M.Tech in Computer Science** (Aug, 2015 - July, 2018)
-  * Institute: **Indian Institute of Technology Hyderabad (IITH), India**
-  * Advisor: [Vineeth N Balasubramanian](http://www.iith.ac.in/~vineethnb/)
-  * GPA: 9.50 / 10.0
-  * Details: 
-    *  Masters' degree with focus on machine learning
-    *  Worked on projects that use Deep Learning concepts for Social Graph Analysis.
-    *  Research work on temporal graphs accepted in ACM [CoDS-COMAD 2018](http://cods-comad.in/2018/index.html) conference: [STWalk](https://arxiv.org/pdf/1711.04150.pdf).
-    *  Research paper on static graph analysis hosted on arXiv: [HCODA](https://arxiv.org/pdf/1612.09435.pdf).
-    *  Completed three internships during this period at Bosch, Suzuki and Adobe
-    
-
-* **B.Tech in Computer Science** (Aug, 2010 - July, 2014)
-  * Institute: **Vishwakarma Institute of Technology, Pune, India**
-  * Advisor: [Manasi Patwardhan](https://www.linkedin.com/in/manasi-patwardhan-25215019/)
-  * GPA: 9.02 / 10.0
-  * Details: 
-    *  Worked on a research project named *Exam Time-table Scheduling using Graph Coloring* during third year.
-    *  B.Tech thesis project was on *Generating University Time-table Using Genetic Algorithm*. 
-    *  More details of both projects available on [Projects page](https://supriya-gdptl.github.io/projects/).
-    
-
+  <article class="education-entry">
+    <div class="education-entry__logo education-entry__logo--vit"><img src="https://vit.edu/wp-content/uploads/2024/03/white-logo.webp" alt="Vishwakarma Institute of Technology logo"></div>
+    <div>
+      <span class="portfolio-kicker">August 2010 – July 2014 · Pune, India</span>
+      <h2>Vishwakarma Institute of Technology</h2>
+      <p><strong>B.Tech. in Computer Science</strong> · GPA: 9.02 / 10.0</p>
+      <p>Undergraduate projects included graph-colouring-based exam scheduling and genetic-algorithm-based university timetable generation.</p>
+      <p><a href="https://www.vit.edu/">Institute website ↗</a></p>
+    </div>
+  </article>
+</div>

@@ -8,31 +8,76 @@ redirect_from:
   - /about.html
 ---
 
-<!--I completed a Research-based Master's degree in Computer Science in June 2023 from Simon Fraser University, advised by [Manolis Savva](https://msavva.github.io/).--> <!--I work at the intersection of deep learning, computer vision and graphics. -->
-<!--Currently, I am a Research Intern at Huawei Research Center, Vancouver. -->
+I am a Machine Learning Researcher working in Computer Vision and Computer Graphics, with a focus on 2D/3D understanding, geometric learning, and generative models. My work spans research and applied machine learning, supported by around two years of software engineering experience.
 
-<!--My research work explores developing and evaluating deep learning models for vision/graphics tasks such as 3D shape and scene understanding.  -->
-<!-- the  in the area of 3D indoor scene understanding and my current project focuses on evaluating different deep learning methods for detecting rotated instances of 3D objects in a given scene mesh. -->
-<!-- My current work focuses on 3D indoor scene understanding, which includes learning object arrangement in a scene to reconstruct a given scene or generate a new one.  -->
+I completed my M.Sc. in Computer Science at Simon Fraser University, advised by [Prof. Manolis Savva](https://msavva.github.io/). I am interested in research and engineering roles involving 3D vision, graphics, multimodal learning, and foundation models.
 
-<!--I completed Masters' degree from the [Indian Institute of Technology Hyderabad](http://iith.ac.in/)(IITH), supervised by [Prof. Vineeth N Balasubramanian](https://www.iith.ac.in/~vineethnb/index.html). During this period, I worked on computer vision and graph neural networks.-->
+<div class="portfolio-actions">
+  <a class="portfolio-button" href="https://drive.google.com/file/d/1j4rtCEZBmFccMyfyj18Tbmh6k1zgiuIj/view?usp=sharing">View CV</a>
+  <a class="portfolio-button portfolio-button--quiet" href="mailto:supriya.pandhre9@gmail.com">Email</a>
+  <a class="portfolio-button portfolio-button--quiet" href="https://scholar.google.co.in/citations?user=hblJqn0AAAAJ">Google Scholar</a>
+  <a class="portfolio-button portfolio-button--quiet" href="https://github.com/supriya-gdptl">GitHub</a>
+</div>
 
-<!--I have completed M.Tech with Research Assistantship from [Indian Institute of Technology Hyderabad](http://iith.ac.in/)(IITH), guided by [Prof. Vineeth N Balasubramanian](https://www.iith.ac.in/~vineethnb/index.html). I work in the area of Computer Vision and Graph Analysis. Specifically, generalizing Deep Learning concepts for graphs i.e. non-Euclidean data. My M.Tech thesis topic was **"Undestanding Graph Data Through Deep Leaning Lens"**\[[Link](http://raiith.iith.ac.in/4093/1/Thesis_Mtech_CS_4093.pdf)\]. I also **write blogs** on my understanding of Geometric Deep Learning papers ([cnnforgraphs.blogspot.in](http://cnnforgraphs.blogspot.in/)). -->
+## Research
 
-I am a Machine Learning Researcher working in the Computer Vision (2D/3D) domain. I have 8 years of experience in Machine Learning and around 2 years in Software Engineering, making me proficient in both analytical methodologies and software development.
+<div class="portfolio-grid">
+  <article class="portfolio-card">
+    <a href="/papers/evaluate3d.html"><img src="/papers/img/paper_thumbnail.png" alt="3D shape rotation invariance research results"></a>
+    <div class="portfolio-card__body">
+      <span class="portfolio-kicker">3D shape understanding · CRV 2023</span>
+      <h3><a href="/papers/evaluate3d.html">Evaluating 3D Shape Analysis Methods for Robustness to Rotation Invariance</a></h3>
+      <p>Evaluating 3D shape descriptors under rotations, partial observations, and challenging negative pairs.</p>
+      <a class="portfolio-link" href="https://arxiv.org/abs/2305.18557">Read paper ↗</a>
+    </div>
+  </article>
+  <article class="portfolio-card">
+    <a href="https://arxiv.org/abs/2304.03188"><img src="https://arxiv.org/html/2304.03188v3/Figures/teaser2.png" alt="Representative 3D indoor scene analysis and synthesis results from the survey paper"></a>
+    <div class="portfolio-card__body">
+      <span class="portfolio-kicker">3D scene understanding · Computer Graphics Forum</span>
+      <h3><a href="https://arxiv.org/abs/2304.03188">Advances in Data-Driven Analysis and Synthesis of 3D Indoor Scenes</a></h3>
+      <p>A survey of data-driven methods for 3D indoor scene analysis, reconstruction, and synthesis.</p>
+      <a class="portfolio-link" href="https://arxiv.org/abs/2304.03188">Read paper ↗</a>
+    </div>
+  </article>
+</div>
 
-I am looking for a full-time role as a Machine Learning Engineer / Software Engineer / Data Analyst. If your team has any open position that aligns with my profile, please reach out. <!--I'd appreciate the opportunity to chat about potential opportunities.-->
+## Selected projects
 
-<!--Please find my [resume here](https://drive.google.com/file/d/13CRQ-WSPXjU0Yjkzd1YuEWKlNfGaJ10J/view?usp=sharing) \[Last updated: Sept 2023\]. -->
-<!--Please find my [resume here](https://drive.google.com/file/d/1roPeUTe5PggRvKeRwFL9XjmbGZY0efHj/view?usp=sharing) \[Last updated: Sept 2023\].-->
-<!--I am always open to work on challenging problems from different domains. Please feel free to send me an email([spandhre@sfu.ca](spandhre@sfu.ca)) if you would like to collaborate.-->
-<!--Please find my [resume here](https://drive.google.com/file/d/16NRQSndS-SftIu0hmcNP90lVYs0W1kBN/view?usp=sharing) \[Last updated: Sept 2023\].-->
-<!--Please find my [resume here](https://drive.google.com/file/d/1cs36ze6wDmGK4Fl3_5Wl4hDt_K_c9RYU/view?usp=sharing)\[Last updated: Sept 2023\].-->
-<!--Please find my [resume here](https://drive.google.com/file/d/1YBrM8lDEwBIm_eiDpQnO6IWAQ4dp5wFr/view?usp=sharing)\[Last updated: Oct 2024\].-->
-<!--Please find my [resume here](https://drive.google.com/file/d/1Gc-530K1ZoInT03Qdz1UjJlLwDFy6xs2/view?usp=sharing)\[Last updated: May 2026\].-->
-Please find my [resume here](https://drive.google.com/file/d/1j4rtCEZBmFccMyfyj18Tbmh6k1zgiuIj/view?usp=sharing)\[Last updated: May 2026\].
+<div class="portfolio-grid">
+  <article class="portfolio-card">
+    <div class="portfolio-visual portfolio-visual--3d" role="img" aria-label="Illustration of modular 3D chair assembly"><span>3D</span><i></i><b></b></div>
+    <div class="portfolio-card__body">
+      <span class="portfolio-kicker">3D modeling · Computer Graphics</span>
+      <h3><a href="/projects/">3D Chair Mix-N-Match Modeling</a></h3>
+      <p>Part-based chair recomposition with geometric plausibility scoring.</p>
+      <a class="portfolio-link" href="/projects/">Project details ↗</a>
+    </div>
+  </article>
+  <article class="portfolio-card">
+    <div class="portfolio-visual portfolio-visual--video" role="img" aria-label="Illustration of video frames aligned with a language query"><span>VIDEO</span><i></i><b></b></div>
+    <div class="portfolio-card__body">
+      <span class="portfolio-kicker">Video understanding · Multimodal ML</span>
+      <h3><a href="/projects/">Language-based Video Moment Localization</a></h3>
+      <p>Localizing video segments from natural-language descriptions.</p>
+      <a class="portfolio-link" href="/projects/">Project details ↗</a>
+    </div>
+  </article>
+</div>
 
+## Education
 
+<div class="education-strip">
+  <a href="https://www.sfu.ca/"><img src="https://www.sfu.ca/content/sfu/communicators-toolkit/brand/guidelines/logos/logo-types/_jcr_content/main_content/image_1142589382.img.original.low.png/1729103700135.png" alt="Simon Fraser University logo"></a>
+  <a href="https://www.iith.ac.in/"><img src="https://www.iith.ac.in/assets/images/news/Logo_SanskritMotto_Horizontal.png" alt="IIT Hyderabad logo"></a>
+  <a class="education-wordmark" href="https://www.vit.edu/" aria-label="Vishwakarma Institute of Technology"><img src="https://vit.edu/wp-content/uploads/2024/03/white-logo.webp" alt="Vishwakarma Institute of Technology logo"></a>
+  <p><strong>Simon Fraser University</strong> · M.Sc. Computer Science<br><strong>Indian Institute of Technology Hyderabad</strong> · M.Tech Computer Science<br><strong>Vishwakarma Institute of Technology</strong> · B.Tech Computer Science</p>
+  <a class="portfolio-link" href="/education/">Education details ↗</a>
+</div>
+
+## Contact {#contact}
+
+For research collaborations or professional opportunities, please email [supriya.pandhre9@gmail.com](mailto:supriya.pandhre9@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/supriya-gadi-patil-b80a64115/).
 
 ### Updates:
 * \[*Oct 2026*\] Completed setting up local coding agent with Codex CLI and Gemma4-12B LLM
@@ -121,3 +166,19 @@ Please find my [resume here](https://drive.google.com/file/d/1j4rtCEZBmFccMyfyj1
 
 * \[*11-13 Jan 2018*\] Presented my research work "STWalk: Learning Trajectory Representations in Temporal Graphs" at [**CoDS-COMAD 2018**](http://cods-comad.in/2018/index.html).
 
+
+
+<section class="visitor-panel" id="visitor-statistics">
+  <div class="visitor-panel__copy">
+    <span class="portfolio-kicker">WEBSITE ANALYTICS</span>
+    <h2>Visitor statistics</h2>
+    <p>See how many people visit this website, which pages they read, and where visitors find the site.</p>
+    {% if site.analytics.goatcounter_code %}
+      <a class="portfolio-button" href="https://{{ site.analytics.goatcounter_code }}.goatcounter.com/">Open private analytics dashboard ↗</a>
+    {% else %}
+      <p class="visitor-panel__setup">Analytics is ready to connect. Create a free GoatCounter site, then add its site code to <code>analytics.goatcounter_code</code> in <code>_config.yml</code>. Page views will start appearing after the site is published.</p>
+      <a class="portfolio-link" href="https://www.goatcounter.com/">Set up GoatCounter ↗</a>
+    {% endif %}
+  </div>
+  <div class="visitor-panel__metric"><span>ALL-TIME PAGE VIEWS</span><div id="goatcounter-visit-count"><strong>Connect analytics to show visits</strong></div><small>Updated by GoatCounter</small></div>
+</section>
