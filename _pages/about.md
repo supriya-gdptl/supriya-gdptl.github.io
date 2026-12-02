@@ -77,6 +77,8 @@ I completed my M.Sc. in Computer Science at Simon Fraser University, advised by 
 
 ## Contact {#contact}
 
+For research collaborations or professional opportunities, please email [supriya.pandhre9@gmail.com](mailto:supriya.pandhre9@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/supriya-gadi-patil-b80a64115/).
+
 ### Updates:
 * \[*Oct 2026*\] Completed setting up local coding agent with Codex CLI and Gemma4-12B LLM
 * \[*Oct 2026*\] Created a website to list top AI tutorials: [AI Tutorial List](https://supriya-gdptl.github.io/ai-tutorial-list/)
