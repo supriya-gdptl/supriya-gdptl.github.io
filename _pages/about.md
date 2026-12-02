@@ -19,11 +19,79 @@ redirect_from:
 
 <!--I have completed M.Tech with Research Assistantship from [Indian Institute of Technology Hyderabad](http://iith.ac.in/)(IITH), guided by [Prof. Vineeth N Balasubramanian](https://www.iith.ac.in/~vineethnb/index.html). I work in the area of Computer Vision and Graph Analysis. Specifically, generalizing Deep Learning concepts for graphs i.e. non-Euclidean data. My M.Tech thesis topic was **"Undestanding Graph Data Through Deep Leaning Lens"**\[[Link](http://raiith.iith.ac.in/4093/1/Thesis_Mtech_CS_4093.pdf)\]. I also **write blogs** on my understanding of Geometric Deep Learning papers ([cnnforgraphs.blogspot.in](http://cnnforgraphs.blogspot.in/)). -->
 
-I am a Machine Learning Researcher working in the Computer Vision (2D/3D) domain. I have 8 years of experience in Machine Learning and around 2 years in Software Engineering, making me proficient in both analytical methodologies and software development.
+I am a Machine Learning Researcher working in Computer Vision and Computer Graphics, with a focus on 2D/3D understanding, geometric learning, and generative models. My work spans research and applied machine learning, supported by around two years of software engineering experience.
 
-I am looking for a full-time role as a Machine Learning Engineer / Software Engineer / Data Analyst. If your team has any open position that aligns with my profile, please reach out. <!--I'd appreciate the opportunity to chat about potential opportunities.-->
+I completed my M.Sc. in Computer Science at Simon Fraser University, advised by [Prof. Manolis Savva](https://msavva.github.io/). I am interested in research and engineering roles involving 3D vision, graphics, multimodal learning, and foundation models.
 
-<!--Please find my [resume here](https://drive.google.com/file/d/13CRQ-WSPXjU0Yjkzd1YuEWKlNfGaJ10J/view?usp=sharing) \[Last updated: Sept 2023\]. -->
+<div class="portfolio-actions">
+  <a class="portfolio-button" href="https://drive.google.com/file/d/1j4rtCEZBmFccMyfyj18Tbmh6k1zgiuIj/view?usp=sharing">View CV</a>
+  <a class="portfolio-button portfolio-button--quiet" href="mailto:supriya.pandhre9@gmail.com">Email</a>
+  <a class="portfolio-button portfolio-button--quiet" href="https://scholar.google.co.in/citations?user=hblJqn0AAAAJ">Google Scholar</a>
+  <a class="portfolio-button portfolio-button--quiet" href="https://github.com/supriya-gdptl">GitHub</a>
+</div>
+
+## Research
+
+<div class="portfolio-grid">
+  <article class="portfolio-card">
+    <a href="/papers/evaluate3d.html"><img src="/papers/img/paper_thumbnail.png" alt="3D shape rotation invariance research results"></a>
+    <div class="portfolio-card__body">
+      <span class="portfolio-kicker">3D shape understanding · CRV 2023</span>
+      <h3><a href="/papers/evaluate3d.html">Evaluating 3D Shape Analysis Methods for Robustness to Rotation Invariance</a></h3>
+      <p>Evaluating 3D shape descriptors under rotations, partial observations, and challenging negative pairs.</p>
+      <a class="portfolio-link" href="https://arxiv.org/abs/2305.18557">Read paper ↗</a>
+    </div>
+  </article>
+  <article class="portfolio-card">
+    <a href="https://arxiv.org/abs/2304.03188"><img src="https://arxiv.org/html/2304.03188v3/Figures/teaser2.png" alt="Representative 3D indoor scene analysis and synthesis results from the survey paper"></a>
+    <div class="portfolio-card__body">
+      <span class="portfolio-kicker">3D scene understanding · Computer Graphics Forum</span>
+      <h3><a href="https://arxiv.org/abs/2304.03188">Advances in Data-Driven Analysis and Synthesis of 3D Indoor Scenes</a></h3>
+      <p>A survey of data-driven methods for 3D indoor scene analysis, reconstruction, and synthesis.</p>
+      <a class="portfolio-link" href="https://arxiv.org/abs/2304.03188">Read paper ↗</a>
+    </div>
+  </article>
+</div>
+
+## Selected projects
+
+<div class="portfolio-grid">
+  <article class="portfolio-card">
+    <div class="portfolio-visual portfolio-visual--3d" role="img" aria-label="Illustration of modular 3D chair assembly"><span>3D</span><i></i><b></b></div>
+    <div class="portfolio-card__body">
+      <span class="portfolio-kicker">3D modeling · Computer Graphics</span>
+      <h3><a href="/projects/">3D Chair Mix-N-Match Modeling</a></h3>
+      <p>Part-based chair recomposition with geometric plausibility scoring.</p>
+      <a class="portfolio-link" href="/projects/">Project details ↗</a>
+    </div>
+  </article>
+  <article class="portfolio-card">
+    <div class="portfolio-visual portfolio-visual--video" role="img" aria-label="Illustration of video frames aligned with a language query"><span>VIDEO</span><i></i><b></b></div>
+    <div class="portfolio-card__body">
+      <span class="portfolio-kicker">Video understanding · Multimodal ML</span>
+      <h3><a href="/projects/">Language-based Video Moment Localization</a></h3>
+      <p>Localizing video segments from natural-language descriptions.</p>
+      <a class="portfolio-link" href="/projects/">Project details ↗</a>
+    </div>
+  </article>
+</div>
+
+## Education
+
+<div class="education-strip">
+  <a href="https://www.sfu.ca/"><img src="https://www.sfu.ca/etc/designs/clf/clientlibs/clf4/default/img/SFU_horizontal_reversed_colour_rgb.png" alt="Simon Fraser University logo"></a>
+  <a href="https://www.iith.ac.in/"><img src="https://www.iith.ac.in/assets/images/news/Logo_SanskritMotto_Horizontal.png" alt="IIT Hyderabad logo"></a>
+  <a class="education-wordmark" href="https://www.vit.edu/" aria-label="Vishwakarma Institute of Technology">VI</a>
+  <p><strong>Simon Fraser University</strong> · M.Sc. Computer Science<br><strong>Indian Institute of Technology Hyderabad</strong> · M.Tech Computer Science<br><strong>Vishwakarma Institute of Technology</strong> · B.Tech Computer Science</p>
+  <a class="portfolio-link" href="/education/">Education details ↗</a>
+</div>
+
+## Contact
+
+For research collaborations or professional opportunities, please get in touch at [supriya.pandhre9@gmail.com](mailto:supriya.pandhre9@gmail.com), or connect through [LinkedIn](https://www.linkedin.com/in/supriya-gadi-patil-b80a64115/).
+
+
+Please find my [resume here](https://drive.google.com/file/d/13CRQ-WSPXjU0Yjkzd1YuEWKlNfGaJ10J/view?usp=sharing) \[Last updated: Sept 2023\]. -->
 <!--Please find my [resume here](https://drive.google.com/file/d/1roPeUTe5PggRvKeRwFL9XjmbGZY0efHj/view?usp=sharing) \[Last updated: Sept 2023\].-->
 <!--I am always open to work on challenging problems from different domains. Please feel free to send me an email([spandhre@sfu.ca](spandhre@sfu.ca)) if you would like to collaborate.-->
 <!--Please find my [resume here](https://drive.google.com/file/d/16NRQSndS-SftIu0hmcNP90lVYs0W1kBN/view?usp=sharing) \[Last updated: Sept 2023\].-->
