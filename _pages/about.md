@@ -70,7 +70,7 @@ I completed my M.Sc. in Computer Science at Simon Fraser University, advised by 
 <div class="education-strip">
   <a href="https://www.sfu.ca/"><img src="https://www.sfu.ca/content/sfu/communicators-toolkit/brand/guidelines/logos/logo-types/_jcr_content/main_content/image_1142589382.img.original.low.png/1729103700135.png" alt="Simon Fraser University logo"></a>
   <a href="https://www.iith.ac.in/"><img src="https://www.iith.ac.in/assets/images/news/Logo_SanskritMotto_Horizontal.png" alt="IIT Hyderabad logo"></a>
-  <a class="education-wordmark" href="https://www.vit.edu/" aria-label="Vishwakarma Institute of Technology">VI</a>
+  <a class="education-wordmark" href="https://www.vit.edu/" aria-label="Vishwakarma Institute of Technology"><img src="https://vit.edu/wp-content/uploads/2024/03/white-logo.webp" alt="Vishwakarma Institute of Technology logo"></a>
   <p><strong>Simon Fraser University</strong> · M.Sc. Computer Science<br><strong>Indian Institute of Technology Hyderabad</strong> · M.Tech Computer Science<br><strong>Vishwakarma Institute of Technology</strong> · B.Tech Computer Science</p>
   <a class="portfolio-link" href="/education/">Education details ↗</a>
 </div>
