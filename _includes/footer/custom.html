@@ -2,6 +2,15 @@
 <a href="/sitemap/">Sitemap</a>
 {% if site.analytics.goatcounter_code %}
 <script data-goatcounter="https://{{ site.analytics.goatcounter_code }}.goatcounter.com/count"
-        async src="https://gc.zgo.at/count.js"></script>
+        src="https://gc.zgo.at/count.js"></script>
+<script>
+  if (document.getElementById("goatcounter-visit-count") &&
+      window.goatcounter && window.goatcounter.visit_count) {
+    window.goatcounter.visit_count({
+      append: "#goatcounter-visit-count",
+      path: "TOTAL"
+    });
+  }
+</script>
 {% endif %}
 <!-- end custom footer snippets -->
