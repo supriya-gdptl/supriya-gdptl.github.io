@@ -203,5 +203,5 @@ Please find my [resume here](https://drive.google.com/file/d/1j4rtCEZBmFccMyfyj1
       <a class="portfolio-link" href="https://www.goatcounter.com/">Set up GoatCounter ↗</a>
     {% endif %}
   </div>
-  <div class="visitor-panel__metric"><span>VISITS</span><strong>Live stats</strong><small>Available after analytics setup</small></div>
+  <div class="visitor-panel__metric"><span>ALL-TIME PAGE VIEWS</span><div id="goatcounter-visit-count"><strong>Connect analytics to show visits</strong></div><small>Updated by GoatCounter</small></div>
 </section>
