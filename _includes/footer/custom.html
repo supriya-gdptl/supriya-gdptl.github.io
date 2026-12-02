@@ -2,15 +2,7 @@
 <a href="/sitemap/">Sitemap</a>
 {% if site.analytics.goatcounter_code %}
 <script data-goatcounter="https://{{ site.analytics.goatcounter_code }}.goatcounter.com/count"
-        src="https://gc.zgo.at/count.js"></script>
-<script>
-  if (document.getElementById("goatcounter-visit-count") &&
-      window.goatcounter && window.goatcounter.visit_count) {
-    window.goatcounter.visit_count({
-      append: "#goatcounter-visit-count",
-      path: "TOTAL"
-    });
-  }
-</script>
+        src="https://gc.zgo.at/count.js"
+        onload="if (window.goatcounter && window.goatcounter.visit_count) { window.goatcounter.visit_count({append: '#goatcounter-visit-count', path: 'TOTAL'}); }"></script>
 {% endif %}
 <!-- end custom footer snippets -->
