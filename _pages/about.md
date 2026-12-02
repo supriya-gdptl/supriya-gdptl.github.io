@@ -79,7 +79,7 @@ I completed my M.Sc. in Computer Science at Simon Fraser University, advised by 
 ## Education
 
 <div class="education-strip">
-  <a href="https://www.sfu.ca/"><img src="https://www.sfu.ca/etc/designs/clf/clientlibs/clf4/default/img/SFU_horizontal_reversed_colour_rgb.png" alt="Simon Fraser University logo"></a>
+  <a href="https://www.sfu.ca/"><img src="https://www.sfu.ca/content/sfu/communicators-toolkit/brand/guidelines/logos/logo-types/_jcr_content/main_content/image_1142589382.img.original.low.png/1729103700135.png" alt="Simon Fraser University logo"></a>
   <a href="https://www.iith.ac.in/"><img src="https://www.iith.ac.in/assets/images/news/Logo_SanskritMotto_Horizontal.png" alt="IIT Hyderabad logo"></a>
   <a class="education-wordmark" href="https://www.vit.edu/" aria-label="Vishwakarma Institute of Technology">VI</a>
   <p><strong>Simon Fraser University</strong> · M.Sc. Computer Science<br><strong>Indian Institute of Technology Hyderabad</strong> · M.Tech Computer Science<br><strong>Vishwakarma Institute of Technology</strong> · B.Tech Computer Science</p>
@@ -189,3 +189,19 @@ Please find my [resume here](https://drive.google.com/file/d/1j4rtCEZBmFccMyfyj1
 
 * \[*11-13 Jan 2018*\] Presented my research work "STWalk: Learning Trajectory Representations in Temporal Graphs" at [**CoDS-COMAD 2018**](http://cods-comad.in/2018/index.html).
 
+
+
+<section class="visitor-panel" id="visitor-statistics">
+  <div class="visitor-panel__copy">
+    <span class="portfolio-kicker">WEBSITE ANALYTICS</span>
+    <h2>Visitor statistics</h2>
+    <p>See how many people visit this website, which pages they read, and where visitors find the site.</p>
+    {% if site.analytics.goatcounter_code %}
+      <a class="portfolio-button" href="https://{{ site.analytics.goatcounter_code }}.goatcounter.com/">Open private analytics dashboard ↗</a>
+    {% else %}
+      <p class="visitor-panel__setup">Analytics is ready to connect. Create a free GoatCounter site, then add its site code to <code>analytics.goatcounter_code</code> in <code>_config.yml</code>. Page views will start appearing after the site is published.</p>
+      <a class="portfolio-link" href="https://www.goatcounter.com/">Set up GoatCounter ↗</a>
+    {% endif %}
+  </div>
+  <div class="visitor-panel__metric"><span>VISITS</span><strong>Live stats</strong><small>Available after analytics setup</small></div>
+</section>
