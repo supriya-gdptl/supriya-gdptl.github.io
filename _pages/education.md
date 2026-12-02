@@ -28,7 +28,7 @@ author_profile: true
   </article>
 
   <article class="education-entry">
-    <div class="education-entry__logo education-entry__logo--vit"><span>VIT</span><small>PUNE</small></div>
+    <div class="education-entry__logo education-entry__logo--vit"><img src="https://vit.edu/wp-content/uploads/2024/03/white-logo.webp" alt="Vishwakarma Institute of Technology logo"></div>
     <div>
       <span class="portfolio-kicker">August 2010 – July 2014 · Pune, India</span>
       <h2>Vishwakarma Institute of Technology</h2>
