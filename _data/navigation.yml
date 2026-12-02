@@ -1,5 +1,9 @@
 # Main navigation
 main:
+  - title: "About"
+    url: /
+  - title: "News"
+    url: /news/
   - title: "Publications"
     url: /publications/
   - title: "Projects"
@@ -8,7 +12,3 @@ main:
     url: /work_experience/
   - title: "Education"
     url: /education/
-  - title: "Contact"
-    url: /#contact
-  - title: "Visitors"
-    url: /#visitor-statistics
