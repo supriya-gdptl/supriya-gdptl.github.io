@@ -86,7 +86,7 @@ I completed my M.Sc. in Computer Science at Simon Fraser University, advised by 
   <a class="portfolio-link" href="/education/">Education details ↗</a>
 </div>
 
-## Contact
+## Contact {#contact}
 
 For research collaborations or professional opportunities, please get in touch at [supriya.pandhre9@gmail.com](mailto:supriya.pandhre9@gmail.com), or connect through [LinkedIn](https://www.linkedin.com/in/supriya-gadi-patil-b80a64115/).
 
