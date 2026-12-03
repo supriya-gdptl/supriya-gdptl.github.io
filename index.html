@@ -413,7 +413,28 @@
       </div>
     </footer>
     
-__SCRIPT_BLOCK__
+    <script>
+      document.getElementById('year').textContent=new Date().getFullYear();
+      (function(){
+        const button=document.querySelector('.theme-toggle');
+        const icon=button.querySelector('.theme-icon');
+        const stored=localStorage.getItem('theme');
+        if(stored==='dark') document.documentElement.dataset.theme='dark';
+        function update(){
+          const dark=document.documentElement.dataset.theme==='dark';
+          icon.textContent=dark?'☀️':'🌙';
+          button.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+          button.title=dark?'Switch to light mode':'Switch to dark mode';
+        }
+        update();
+        button.addEventListener('click',function(){
+          const dark=document.documentElement.dataset.theme!=='dark';
+          document.documentElement.dataset.theme=dark?'dark':'light';
+          localStorage.setItem('theme',dark?'dark':'light');
+          update();
+        });
+      })();
+      </script>
 
   </body>
 </html>
