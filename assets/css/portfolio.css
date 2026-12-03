@@ -70,7 +70,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 28px;color:var(--muted);f
 @media(max-width:420px){
  .profile{display:block}.profile-photo-frame{margin-bottom:14px}
  .publication{grid-template-columns:1fr}.pub-image{width:150px}
- .no-image{padding-left:0}.project{grid-template-columns:42px 1fr;gap:12px}
+ .no-image{padding-left:0}.project{grid-template-columns:90px minmax(0,1fr);gap:14px}
  .project-mark{width:40px;height:40px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
