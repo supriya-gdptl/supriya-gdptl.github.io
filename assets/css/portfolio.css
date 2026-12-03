@@ -50,7 +50,7 @@ a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
 .timeline-item p{font-size:14px;color:var(--muted);margin:3px 0}
 .education-row{display:grid;grid-template-columns:138px 1fr;gap:22px;align-items:center;padding:17px 0;border-top:1px solid var(--line)}
 .education-row:first-of-type{border-top:0;padding-top:2px}
-.education-logo{height:76px;display:flex;align-items:center;justify-content:center;padding:9px;background:#fff;border-radius:3px}
+.education-logo{height:76px;display:flex;align-items:center;justify-content:center;background:#fff}
 .education-logo img{max-width:100%;max-height:100%;object-fit:contain}
 .vit-logo{background:#152e59;border-radius:3px}.education-row p{font-size:14px;color:var(--muted);margin:3px 0}
 .contact-section{border-bottom:0}
